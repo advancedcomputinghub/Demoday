@@ -782,9 +782,9 @@ export default function App() {
             {[
               { time: '9:00 AM', tag: 'Registration', tagBlue: true, title: 'Registration', desc: 'Check-in and registration for attendees and teams.' },
               { time: '9:30 AM', tag: 'Keynote', tagBlue: false, title: 'The Trajectory of Automotive Cybersecurity and the Role of AI', desc: 'Keynote talk by Dr. Andre Weimerskirch, Block Harbour.' },
-              { time: '10:00 AM', tag: 'Opening', tagBlue: false, title: 'Opening Ceremony & Demo Sessions', desc: 'Welcome remarks and beginning of project demos.' },
-              { time: '12:00 PM', tag: 'Awards', tagBlue: false, title: 'Award Ceremony', desc: 'Announcing winners and recognition of outstanding projects.' },
-              { time: '12:30 PM', tag: 'Closing', tagBlue: true, title: 'Closing & Networking', desc: 'Event concludes. Informal networking with guests and recruiters.', last: true },
+              { time: '10:30 AM', tag: 'Opening', tagBlue: false, title: 'Opening Ceremony & Demo Sessions', desc: 'Welcome remarks and beginning of project demos.' },
+              { time: '12:30 PM', tag: 'Awards', tagBlue: false, title: 'Award Ceremony', desc: 'Announcing winners and recognition of outstanding projects.' },
+              { time: '1:00 PM', tag: 'Closing', tagBlue: true, title: 'Closing & Networking', desc: 'Event concludes. Informal networking with guests and recruiters.', last: true },
             ].map((item, i) => (
               <motion.div key={i} className="group flex gap-4 md:gap-6 items-start" variants={scheduleItemVariants}>
                 <div className="flex flex-col items-center shrink-0 -mb-5">
@@ -853,7 +853,7 @@ export default function App() {
               </AccordionTrigger>
               <AccordionContent className="w-full px-4 py-4 md:px-6 md:py-6 bg-white/[0.03] rounded-b-xl border-t border-white/10">
                 <p className="text-gray-300 leading-relaxed">
-                  {EVENT_DATE.toDateString()}, from 9:00 AM to 12:30 PM at the School of Computer Science Advanced Computing and Innovation Hub, 300 Ouellette Avenue, 4th floor.
+                  {EVENT_DATE.toDateString()}, from 9:00 AM to 1:00 PM at the School of Computer Science Advanced Computing and Innovation Hub, 300 Ouellette Avenue, 4th floor.
                 </p>
               </AccordionContent>
             </AccordionItem>
