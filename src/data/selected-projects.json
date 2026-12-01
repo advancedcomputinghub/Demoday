@@ -1,761 +1,518 @@
 [
   {
     "id": "zone-1",
-    "name": "Zone 1 Cybersecurity & Blockchain",
-    "theme": "Security, distributed systems, backend infrastructure, trust, verification",
+    "name": "Zone 1: AI, Machine Learning & Intelligent Applications",
+    "theme": "LLMs, computer vision, health and career intelligence, explainability, AI developer tools",
     "projects": [
       {
         "id": "p-01",
-        "title": "VeriPay",
-        "description": "VeriPay is an invoice verification technology that aids companies in securely detecting fraudulent or modified invoices. A synthesis of artificial intelligence, cryptography, and rule-based methodologies is employed to authenticate invoices submitted by users on the website. The system processes invoice data, verifying the accuracy of payment and invoice details while identifying errors or duplications. The front end was developed using Next.js, the back end was constructed with FastAPI, the database was implemented with PostgreSQL, and payment data was acquired and evaluated through AI models. VeriPay seeks to aid businesses in reducing financial fraud and enhancing consumer confidence during online transactions.",
+        "title": "CareerAI",
+        "description": "CareerAI — AI-Powered Career & Job Intelligence Platform Developed a full-stack AI-powered career platform that helps users discover jobs and improve their job-application process through AI Assistant, Resume Analysis, Job Matching, Cover-Letter Generation, and Interview Training. Implemented Standard, Premium, and Pro subscription tiers, usage tracking, analytics, and an Admin Portal for monitoring users, jobs, AI usage, subscriptions, and platform activity. Resume-ready version CareerAI | AI-Powered Career & Job Intelligence Platform - Built a full-stack AI career platform integrating job discovery, resume analysis, job matching, cover-letter generation, AI assistance, and interview training. - Implemented tier-based access (Standard/Premium/Pro) with usage tracking, analytics, and subscription/payment integration. - Developed an Admin Portal for centralized management of users, jobs, AI usage, subscriptions, and platform activity.",
         "team": [
-          "Hassan Sajid",
-          "Meet Solanki",
-          "Aryan Sanghvi",
-          "Aryan Aryan",
-          "Brandon Jillson"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Professor Sherif Saad"
-      },
-      {
-        "id": "p-02",
-        "title": "MOSAIC (Multimodal Integrity Checker)",
-        "description": "MOSAIC is an AI-powered system that detects misinformation in social media posts by analyzing both the image and accompanying text together. A user submits a post, and seven specialized models trained across multiple real-world datasets evaluate whether the content appears manipulated or misleading. Their outputs are combined using weighted voting to produce a final credibility verdict, giving users a reliable tool to identify potentially fake or out-of-context media.",
-        "team": [
-          "Bhabin Pradhan",
-          "Amer Odobasic",
-          "Marc Rivas Deras",
-          "Darren Vo"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Ziad Kobti"
-      },
-      {
-        "id": "p-03",
-        "title": "TARA (Threat Analysis Risk Assistant)",
-        "description": "TARA is an AI-driven vulnerability explorer that aggregates CVE data and automatically translates it into structured, easy-to-understand automotive security profiles, helping students and engineers quickly assess risks and mitigations.",
-        "team": [
-          "Ibrahim Arain",
-          "Sahaj Kataria"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Ikjot Saini"
-      },
-      {
-        "id": "p-04",
-        "title": "Secure Blockchain-Integrated Federated Learning for IoT",
-        "description": "A privacy-preserving distributed machine learning system that combines Federated Learning with Blockchain technology to enable secure, verifiable model training across IoT edge devices. The system features anomaly detection using the NSL-KDD dataset, z-score-based poisoning detection, and reputation-weighted aggregation - all recorded on an immutable blockchain ledger.",
-        "team": [
-          "Kapilrajsinh Jadeja",
-          "Laeya Royan Sadhya",
-          "Dev Patel"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Saeed Samet"
-      },
-      {
-        "id": "p-05",
-        "title": "Securing EV Charging Networks",
-        "description": "We designed a blockchain-based EV charging system where the charger records session data and issues a secure token to the EV. A session can only resume if the EV provides a valid ID, token, and is within the expiry time, preventing unauthorized or replay attacks.",
-        "team": [
-          "Landon Hadre",
-          "Daniel Slobodnik"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Ikjot Saini"
-      },
-      {
-        "id": "p-06",
-        "title": "SentinelLine: AI-Driven Malware Triage",
-        "description": "SentinelLine is an intelligent extension to the open-source malware analysis platform Assemblyline. The system uses an agentic AI layer to automatically triage suspicious files, decide how deeply they should be analyzed, and provide explainable reasoning for each decision. By prioritizing high-risk samples and routing uncertain cases to human analysts, SentinelLine aims to improve cybersecurity efficiency while maintaining transparency and safety.",
-        "team": [
-          "Hadiyah Arif",
-          "Faria Islam",
-          "Roman Oglan",
-          "Mona Hicham Moussa",
-          "John Rafael Diaz Cabangon"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Professor Sherif Saad"
-      },
-      {
-        "id": "p-07",
-        "title": "VANET Intrusion Detection with ML",
-        "description": "As a part of an autonomous driving and intelligent transportation system, VANETs enable communication between vehicles and infrastructure to improve transportation safety and efficiency. However, their distributed and dynamic nature makes them vulnerable to various attacks. To address these security concerns, this project explores the use of machine learning techniques to detect attacks in the system. The proposed framework integrates multiple classic machine learning algorithms that are trained and evaluated using datasets representing different types of intrusion attacks. The results of this project contribute to understanding the effectiveness of machine learning approaches for intrusion detection in VANET environments and provide a foundation for further research and development of intelligent network security systems.",
-        "team": [
-          "Jasman Saran",
-          "Christine Wong",
-          "Asma Altumi"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Dr. Jaekel"
-      },
-      {
-        "id": "p-08",
-        "title": "Personalized Healthcare Monitoring with FL",
-        "description": "we use Federated learning for medical image classification using the MEDMINST dataset and split the images betenn clients using Dirichlet distribution",
-        "team": [
-          "sankalp talreja",
-          "Christian Philip",
-          "Abdul Atif"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Dr.Saeed Samet"
-      }
-    ]
-  },
-  {
-    "id": "zone-2",
-    "name": "Zone 2. Robotics, Simulation & Autonomy",
-    "theme": "Physical systems, simulation, control, perception, RL",
-    "projects": [
-      {
-        "id": "p-09",
-        "title": "Drone Sim",
-        "description": "This project is a drone simulation project in which we created a simulation environment to test a multitude of situations and conditions that an automated drone may face. We worked together to create a simulation environment with interactable and selectable levels for the user to send a drone through a variety of simulations to test automated scripts and pathfinding capabilities. The end goal of the project is to answer the question of how to maximize the drone's performance and mission outcomes with minimum cost or when sensors fail.",
-        "team": [
-          "Vinayak Bains",
-          "Matteo Iacono",
-          "John Millar",
-          "Jennifer Tan",
-          "Ekam Sial"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Ziad Kobti"
-      },
-      {
-        "id": "p-10",
-        "title": "MARL for Cooperative Autonomous Driving",
-        "description": "Our multi-agent reinforcement learning system enables autonomous vehicles to cooperatively navigate complex traffic scenarios. Through custom rewards for safety, efficiency, and coordination, independent agents develop behaviors that create smooth and cooperative traffic flow.",
-        "team": [
-          "Omar Elkott",
-          "David Shabo"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Shaon Shuvo"
-      },
-      {
-        "id": "p-11",
-        "title": "Vision-Based Obstacle Detection & 3D Reconstruction",
-        "description": "This project aims to build an offline computer vision system that processes smartphone video frames for tasks like extraction, segmentation, labeling, object detection with YOLO, and tracking. While 3D reconstruction is a stretch goal, the main focus is creating a reliable pipeline for detection and tracking that can later scale into full 3D modeling for advanced applications such as autonomous perception systems.",
-        "team": [
-          "Liam Mackenzie",
-          "Jabari Namuro",
-          "Haydar beydoun"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Boubakeur Boufama"
-      },
-      {
-        "id": "p-12",
-        "title": "Urban Traffic Optimizer",
-        "description": "The Urban Traffic Optimizer is a real-time analytics platform that uses Python and Eclipse SUMO to simulate and optimize urban intersection traffic. It features procedural map generation, algorithmic phase timing evaluation, and a live Streamlit dashboard for real-time performance visualization.",
-        "team": [
-          "Tonye Marcus",
-          "Jebriel Idwer",
-          "Victoria Odubunmi",
-          "Timmy Odinlo"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Saeed Samet"
-      },
-      {
-        "id": "p-13",
-        "title": "Visualization of generating randomly labeled forests",
-        "description": "My project visualizes a random labeled forest by creating a uniform random partition into N parts then uses Klingsberg's algorithm via Prufer Sequence to generate a randomly labeled trees.",
-        "team": [
-          "Madison Gosselin"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Asish Mukhopadhyay"
-      },
-      {
-        "id": "p-14",
-        "title": "Smart Cars using Raspberry Pi",
-        "description": "This project involves controlling two Raspberry Pi-based smart cars remotely using IP-based communication. The cars are designed to perform multiple intelligent tasks, including obstacle detection, color recognition, and line-following. By integrating sensors and camera modules, the system enables real-time navigation and decision-making, demonstrating concepts of robotics, computer vision, and network-based control.",
-        "team": [
-          "Harshitha Konduru Venkatesh",
-          "Nazim Ali",
-          "Fady Philips",
-          "Harsh Patel",
-          "Sudhina K C"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Ziad Kobti"
-      }
-    ]
-  },
-  {
-    "id": "zone-3",
-    "name": "Zone 3. OI/JLR/SmartMobility",
-    "theme": "HMI, infotainment, vehicle systems, mobility UX",
-    "projects": [
-      {
-        "id": "p-15",
-        "title": "Sports Car Dashboard",
-        "description": "This was part of OIC hackathon project. We created a information and infotainment dashboard for a car.",
-        "team": [
-          "Abdul Rehman Abid",
-          "Muhammad Haroon",
-          "Gurleen Kaur",
-          "Muhammad Nauman Shafique"
+          "Arya Chauhan"
         ],
         "demo": true,
         "poster": false
       },
       {
-        "id": "p-16",
-        "title": "RetroFit",
-        "description": "The RetroFit Connect project is a \"retro-modern\" digital dashboard designed specifically to bring modern safety, navigation, and electric vehicle telemetry to classic Volkswagen Microbuses (19501979) without ruining their iconic vintage aesthetic. Powered by an NXP i.MX 8 processor and the DragonFire operating system , the system features dual high-resolution screens seamlessly unified behind a single pane of glare-free, optically bonded glass. By applying strict safety-driven design principles, \"neo-skeuomorphic\" vintage-style gauges, and retro typography, the dashboard delivers state-of-the-art digital capabilities while keeping driver distraction to a minimum and preserving the nostalgic charm of the classic VW lifestyle.",
+        "id": "p-02",
+        "title": "Partitioned ROBDD and Machine Learning Average Time Optimizations",
+        "description": "in certain problem spaces, dividing a Reduced Ordered Binary Decision Diagram (ROBDD) into 'partitions' with unique orderings can improve time complexity and space complexity of a problem. by utilizing Machine Learning, can we improve this further by optimizing for common inputs to the tree, at the potential cost of a deteriorated worst-case complexity",
         "team": [
-          "Anshul Prajapati",
-          "Ved Prajapati",
-          "Vasu Nindroda",
-          "Safanbhai Vhora",
-          "Priyadharshan Reddy",
-          "Munna Chowhan"
+          "Michael Reed"
+        ],
+        "demo": false,
+        "poster": true
+      },
+      {
+        "id": "p-03",
+        "title": "Empty Shelf Detection",
+        "description": "Stores lose sales when products run out and nobody notices. We developed augmentations to train our models to look at a photo of a store shelf and draws boxes around the gaps, which could be used by staff to know when it needs to be restocked.",
+        "team": [
+          "Eli Pardalis",
+          "Garion DeJonge"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Prashanth Ranga"
+        "poster": false
+      },
+      {
+        "id": "p-04",
+        "title": "Prompt, Retrieve, or Retrain?",
+        "description": "Fine-Tuning Large Language Models: Evaluating Prompt Engineering and Retrieval-Augmented Generation as Baseline Techniques",
+        "team": [
+          "Ekemini John",
+          "Aymen Elhamamy"
+        ],
+        "demo": false,
+        "poster": true
+      },
+      {
+        "id": "p-05",
+        "title": "CourseGraph: AI Course Advisor",
+        "description": "CourseGraph is an AI chatbot that answers University of Windsor course questions, like “Can I take COMP-3150 without COMP-2650?” or “What electives should I take for AI?”. Unlike ChatGPT, which often invents fake courses and prerequisites, CourseGraph looks up the real UWindsor course catalog and program requirements first, then answers with cited course codes. Try the live toggle to see a plain AI make things up while CourseGraph gets it right",
+        "team": [
+          "Adhiraj Singh Bains",
+          "Mathusan Gunabalasingam"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-06",
+        "title": "iSee: AI-Powered Video Monitoring & Understanding",
+        "description": "iSee is an AI-powered video monitoring system that goes beyond traditional surveillance. Through a web-based application, users can view live camera feeds and interact with an AI that understands what it sees. Using vision-language models, iSee aims to let users ask questions about recent footage, generate video summaries, and identify important events without manually reviewing recordings. Our goal is to make video monitoring smarter, more interactive, and accessible.",
+        "team": [
+          "Lynn Hajj Hassan",
+          "Marco Lee-Shi"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-07",
+        "title": "Captain Inhale",
+        "description": "Captain Inhale is an intelligent medical training and monitoring system for asthma inhaler use. The system uses a 3D camera to observe a patient while they perform the inhaler procedure. It detects important actions such as inhaler position, hand movement, mouth interaction, inhaling, pressing the inhaler, and holding breath. The detected actions are compared against the correct inhaler-use sequence. Unity is used to create a 3D simulation that demonstrates the correct inhaler technique. The system then provides simple English feedback when the patient performs a step correctly, misses a step, or completes steps in the wrong order",
+        "team": [
+          "Wissam Al Saub",
+          "Noor Haddad",
+          "Aesha Patel",
+          "Hanan Senah",
+          "Parsia Zahedimazandarani"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-08",
+        "title": "Analyzing Code Review Dataset for Security Vulnerability Detection",
+        "description": "Our project is a machine learning based that analyzes software code reviews and code changes to identify security related activity. Using datasets collected from GitHub and the Couchbase Java Client Gerrit repository, we trained and evaluated machine learning models to classify code review comments and code changes as security related or not security related to identify vulnerabilities.",
+        "team": [
+          "Mustafa Ahmed",
+          "Murtaza Ahmed"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-09",
+        "title": "Automated Fact-Checking with LLMs",
+        "description": "The spread of misinformation represents a major societal challenge: AI agents can confidently generate false information.This project tries to addresses that danger by building infrastructure to rigorously check whether LLMs gave reliable information",
+        "team": [
+          "Daniel Laurin",
+          "Kerui Li",
+          "Simbarashe Mamvura",
+          "Tiziana Nikundana"
+        ],
+        "demo": false,
+        "poster": true
+      },
+      {
+        "id": "p-10",
+        "title": "CryptoPulse: Cryptocurrency Sentiment & Market Analytics",
+        "description": "CryptoPulse is a web-based cryptocurrency analytics platform that uses Artificial Intelligence and Natural Language Processing to analyze the sentiment of cryptocurrency-related tweets. Using the CryptoBERT model, it classifies tweets as bullish, bearish, or neutral and combines the sentiment results with Bitcoin market data. The dashboard presents sentiment trends, market statistics, visualizations, and correlation analysis to help users explore the relationship between public opinion on social media and cryptocurrency market movements. The project aims to demonstrate how AI-based sentiment analysis can support cryptocurrency market research and decision-making.",
+        "team": [
+          "Varunteja Katakam",
+          "VenkatPreetham Gogineni",
+          "Shafeen Aziz"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-11",
+        "title": "MedPath AI",
+        "description": "MedPath AI is a personal healthcare navigation assistant that helps people organize their health information, track symptoms, prepare for medical appointments, manage medications, find nearby care, and understand medical reports through evidence-grounded AI guidance. It provides educational support and organization tools while encouraging users to consult qualified healthcare professionals for medical decisions.",
+        "team": [
+          "Prushti Patel"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-12",
+        "title": "VisionXAI: Explainable Industrial Defect Detection",
+        "description": "Traditional AI visual inspection systems act as \"black boxes\"—they flag manufacturing defects on a production line without explaining why a part failed or where the exact flaw is located. Our project builds an end-to-end Explainable Industrial Anomaly Detection System powered by Vision-Language Models (WinCLIP and AnomalyCLIP). Requiring zero or just a few normal reference images, our pipeline detects subtle surface and structural defects across industrial parts (evaluated on the MVTec AD benchmark), generates pixel-accurate attribution heatmaps using Integrated Gradients, ViT Grad-CAM, and counterfactual fault reconstruction (ABIGX), and produces grounded natural-language inspection reports to help quality-assurance operators make fast, trustworthy decisions",
+        "team": [
+          "Prabhjot Singh",
+          "Sarhan Kapadiya"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-13",
+        "title": "PerfGraph+: Explaining, Fixing and Validating Predicted Performance Bugs",
+        "description": "Machine learning models can flag code that is likely to contain performance bugs, but a bare prediction gives developers little to act on. Working with Jaguar Land Rover (JLR), we extend an existing graph-neural-network bug predictor with three additions. First, a locally hosted large language model explains why each flagged function is risky. Second, it proposes a concrete fix. Third, a validation stage tests each flag by combining static anti-pattern checks, micro-benchmarks of the suggested fix, code-context analysis and an LLM review. The result is a verdict for each function: confirmed, likely or unconfirmed. This turns raw predictions into findings developers can trust and act on.",
+        "team": [
+          "Fady Philips",
+          "Tarun Roy Vardhan Kumpati",
+          "Harshitha Konduru Venkatesh",
+          "Moin Dauva"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-14",
+        "title": "AROS — Multi-Agent AI Coding Orchestrator",
+        "description": "AROS is an open-source, Go-based multi-agent orchestration tool that enables AI coding agents like Claude Code, OpenCode, and GitHub Copilot to collaborate on software development projects. Inspired by the LLM Council concept, AROS follows a structured **Plan → Divide → Work** workflow. Multiple agents propose solutions, a configurable judge agent combines their approaches, tasks are assigned based on agent strengths, and independent tasks execute in parallel. The platform includes human approval checkpoints, shared project memory through secondmem, intelligent task routing, crash recovery, and an interactive terminal interface. The goal is to make AI-assisted software development more collaborative, reliable, and developer-controlled.",
+        "team": [
+          "Rinilkumar Parmar",
+          "Aditiben Fatesinh Parmar"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-15",
+        "title": "PathDRP: Pathway-Based Drug Response Prediction",
+        "description": "Predicting how cancer cells respond to different drugs is an important challenge in drug discovery. Existing machine learning approaches often represent cancer cells independently of the specific drugs being evaluated, potentially overlooking important biological interactions. This project investigates whether incorporating drug-specific protein targets and gene expression information can provide more informative representations of cellular drug sensitivity. We explore a multimodal deep learning approach that integrates biological and chemical information to predict drug response. Through experiments across multiple drug-response datasets, we evaluate the contributions of different data modalities and investigate whether target-conditioned representations can improve the biological relevance and predictive performance of these models. This research aims to support the development of more biologically informed approaches to computational drug discovery.",
+        "team": [
+          "Rocio Rueda",
+          "Sadra Hakim"
+        ],
+        "demo": false,
+        "poster": true
+      },
+      {
+        "id": "p-16",
+        "title": "DSA Tutor",
+        "description": "An AI tutor that explains data structures by talking and drawing at the same time, and lets you interrupt it like a real person.",
+        "team": [
+          "Seun Samuel-Ipaye"
+        ],
+        "demo": true,
+        "poster": false
       },
       {
         "id": "p-17",
-        "title": "Adaptive Off-Road Infotainment Interface",
-        "description": "This project designs an adaptive infotainment interface for off-road vehicles. The system prioritizes critical driving information such as speed, battery status, and terrain conditions while providing secondary features like navigation and music playback. A Unity-based interactive prototype demonstrates context-aware UI behavior designed to reduce driver distraction in rugged environments.",
+        "title": "Ossia",
+        "description": "The primary contribution is image-based bone identification using an AI model trained on more than 27,000 images. Its ability to distinguish human from animal bones and identify bone type and side makes AI the central technology.",
         "team": [
-          "Yang Yuanyuan",
-          "Chase Shen",
-          "Dong Xian"
+          "Juan Jorge Marrufo Algarra",
+          "Jesus Manuel Ramirez Mendez",
+          "Peng Guo"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Masoud"
+        "poster": false
       },
       {
         "id": "p-18",
-        "title": "Luxury Adaptive Infotainment Experience",
-        "description": "We designed a luxury car screen that is simple and calm. Most car screens today are busy and hard to use while driving. Our screen only shows what the driver needs in one quick glance. It adapts based on driving speed. It uses clean design, gold accents on dark navy, and works with voice control. We built it for drivers like Elena, who is 65 and wants things to just work without trouble. The screen is easy to read in bright sun and at night. No tiny text. No hidden menus.",
+        "title": "HealthLens",
+        "description": "HealthLens is an AI-powered proof of concept designed to consolidate healthcare documents into a longitudinal patient record. It validates patient identity, organizes health measurements and trends, identifies missing health parameters, and generates evidence-grounded explanations. Using Python, Flask, SQLite, and a local language model, the prototype explores metabolic, cardiovascular, and women's health patterns, including PCOS-related indicators. It successfully processed 900 mixed real and synthetic de-identified patient workbooks and passed 172 automated tests. The system is educational and non-diagnostic, not clinically validated.",
         "team": [
-          "Kirtankumar Patek",
-          "Harshkumar Patel",
-          "Jainil Patel",
-          "Mit Gujarati",
-          "Yash Kikani"
+          "Sindhu Padmaja Dudekula",
+          "Tanu Sree Reddy Gavinnolla",
+          "Sneha Gunturu",
+          "Uday Kumar Reddy Yarradoddi"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Prof. Prashanth Cheluvasai Ranga"
-      },
+        "poster": false
+      }
+    ]
+  },
+  {
+    "id": "zone-2",
+    "name": "Zone 2: Cybersecurity, Privacy & Networked Systems",
+    "theme": "DNS security, privacy-preserving systems, vehicular communications, breach detection",
+    "projects": [
       {
         "id": "p-19",
-        "title": "OI-RV Dashboard UI/UX Development",
-        "description": "Our project is based on the internship conducted by Ottawa Infotainment, during which we developed the user interface (UI) and user experience (UX) for the recreational vehicle (RV) dashboard. Our project encompasses not only UI and UX design but also the comprehensive consideration of human-machine interaction (HMI). Ultimately, our project revolves around the design, safety, luxury, and the concept of moving home within a vehicle.",
+        "title": "V2V: Evaluating Safety-Critical Vehicular Communications",
+        "description": "This project investigates safety-critical Vehicle-to-Vehicle (V2V) communications using a coupled SUMO and OMNeT++/Veins simulation testbed. Focused on Downtown Windsor's urban core, the framework evaluates IEEE 802.11p Basic Safety Message (BSM) dissemination across decoupled high-risk mobility scenarios, including sudden braking incidents (EEBL), active construction merges (RWW), and pedestrian crosswalk interactions.",
         "team": [
-          "Devendra Bahadur Shahi",
-          "Debalina Barua",
-          "Sadika Sayma",
-          "Tanjina Hoque"
+          "Risheek Jayakumar"
         ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Prashanth Cheluvasai Ranga"
+        "demo": false,
+        "poster": true
       },
       {
         "id": "p-20",
-        "title": "InF1nite Infotainment System",
-        "description": "Industry-sponsored automotive HMI project addressing the intersection of driver safety and passenger engagement. Our three-tier visual hierarchy enables critical information (speed, RPM, gear) to be readable in under 0.5 seconds while cinematic startup sequences and ambient effects create brand moments for secondary audiences. Fully implemented in Figma and Unity with empirical validation proving safety and emotional design coexist without compromise.",
+        "title": "Privacy-Preserving LLM Routing for In-Vehicle Assistants",
+        "description": "an in-car voice assistant that keeps the driver’s personal data on the vehicle. Each request goes to a small local model when private data is involved, or to a larger cloud model after names, places and contacts are masked. Every action is checked before it runs. Each driver has their own encrypted, password-protected profile, so one car can serve several users without any of them seeing another’s data.",
         "team": [
-          "Shaurya Parshad",
-          "Shrinicketh Karattadipalayam Sridharan",
-          "Reshma Kongarapu",
-          "Timothy Eric Dare James Dare",
-          "Venkata Sai Krishna Kakarla",
-          "Sai Harinath Reddy Yelluri"
+          "Ronit Lad",
+          "Ajay Kasturi",
+          "M A Zunaid Arbaaz"
         ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Prof.Prashanth Cheluvasai Ranga"
+        "demo": false,
+        "poster": true
       },
       {
         "id": "p-21",
-        "title": "Analyzer",
-        "description": "Optimize the analysis of features by identifying key patterns and prioritizing the most impactful elements. This helps improve decision-making and enhances overall system performance.",
+        "title": "DNS Cache Poisoning: Local Attack Simulation & Defense",
+        "description": "We have implemented a simulation of the Collaborative Client side DNS cache poisoning attack described in Alharbi et al (2018) IEEE paper, which allows attackers to poison a computer’s DNS cache very quickly. We have implemented mitigations from the same paper to prove that the attack can be prevented. This is fully simulated, meaning no network traffic occurs.",
         "team": [
-          "Sandeep Kapoor",
-          "Ayeshkant Mallick"
+          "Isabelle Timar",
+          "Maria Malic",
+          "Natalie Patterson",
+          "Anika Landicho",
+          "Allen Trifan"
         ],
         "demo": true,
         "poster": false
       },
       {
         "id": "p-22",
-        "title": "VM BUS RETROFIT ( Heritage Tech)",
-        "description": "Integrating a VM Bus retrofit into a 1960s classic transforms a vintage cabin into a high-tech powerhouse by replacing outdated, point-to-point wiring with a streamlined digital communication network. This architecture allows for a digital instrument cluster that mimics the aesthetic of the 1960s while providing precision data and real-time diagnostics, alongside a modern infotainment system that manages everything from climate control to wireless connectivity. By consolidating these functions into a single bus system, you reduce the physical bulk of the wiring harness while gaining the reliability and modularity of a modern vehicle, perfectly blending mid-century soul with 21st-century performance. Would you like me to help you draft a specific feature list for a UI design layout based on this setup?",
+        "title": "Don't Trust the Server",
+        "description": "Checking if your password was leaked usually means trusting a server with your most sensitive secret. We built three breach checkers: a naive one, a k-anonymity one like Have I Been Pwned's, and a stronger blinded-lookup version using cryptography. We then attacked our own systems to measure how much each one still leaks and what extra privacy costs in speed and bandwidth.",
         "team": [
-          "Vishwesh Patel",
-          "Krushil Patel",
-          "Vrushank Rawal",
-          "Kishankumar Mahendrabhai Patel"
+          "Uday Kumar Reddy Yarradoddi",
+          "Sindhu Padmaja",
+          "Tanu Sree Reddy Gavinolla",
+          "Sneha Gunturu"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Prashanth Cheluvasai Ranga"
+        "poster": false
       },
       {
         "id": "p-23",
-        "title": "True North - ML Benchmark Platform",
-        "description": "A platform utilising the benchmarks on different hardwares to aid you with suggestions for an optimal pick suitable for your needs.",
+        "title": "DNS Under Attack",
+        "description": "Our project explores how DNS cache poisoning attacks can still be possible despite security measures like source port randomization. We study how attackers can use a network side channel involving ICMP rate limiting to identify DNS source ports and potentially inject fake DNS records. We also conduct our own experiments using a Linux virtual machine and Wireshark to understand how the attack works and demonstrate the underlying concept.",
         "team": [
-          "Rithish Ashwin Suresh Kumar",
-          "Mohammad Faisal Alam"
+          "Nikhil Nathi",
+          "Sai Srinivas Uppara"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Ranga, Dr. Jiang"
+        "poster": false
+      }
+    ]
+  },
+  {
+    "id": "zone-3",
+    "name": "Zone 3: Interactive Systems, Visualization & Digital Experiences",
+    "theme": "Dashboards, 3D and video processing, games, infotainment, community platforms",
+    "projects": [
+      {
+        "id": "p-24",
+        "title": "APEX R1 Supercar Interface",
+        "description": "APEX R1 is a supercar concept built around one idea: precision creates power. Built on Ottawa Infotainment’s DragonFire Pro platform, our dual-screen HMI carries that idea into the driver's cockpit, combining the bold character of a supercar with an intuitive experience that puts them in control.",
+        "team": [
+          "Ali Al-Wahsh",
+          "Farhan Khan",
+          "Manav Mani",
+          "Tariq Asmaiel"
+        ],
+        "demo": true,
+        "poster": false
       },
       {
-        "id": "p-56",
-        "title": "Luxury SUV Infotainment Interface Design",
-        "description": "This project presents the development of a prototype luxury SUV digital cockpit and infotainment interface. The objective of the project was to demonstrate how modern in-vehicle infotainment systems can integrate multiple vehicle functions into a unified interactive interface. The interface design was initially created using Figma and then implemented in Unity to simulate an interactive vehicle dashboard environment.",
+        "id": "p-25",
+        "title": "TRACE",
+        "description": "TRACE is an interactive dashboard of Canadian government revenue, spending, and budget balance. It uses public Statistics Canada data to compare federal, provincial, and local government, show where the money goes, and track deficit and surplus years, including the years around COVID",
         "team": [
-          "Yunfei Tang",
-          "Ziji Liu",
-          "Tengfei Zhu",
-          "Chenjun Lin"
+          "Abdulrahman Abdulle",
+          "Louis Omini",
+          "Armand Landry Nyemazi"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Prashanth Cheluvasai Ranga"
+        "poster": false
+      },
+      {
+        "id": "p-26",
+        "title": "Windsor Housing Visual Analytics",
+        "description": "Windsor Housing Visual Analytics is a free, public website that explains housing affordability in Windsor, Ontario, using official open data from Statistics Canada and CMHC. Python loads and checks the data in a PostgreSQL warehouse, Apache Superset builds the interactive dashboards, and a React website embeds them alongside plain-language explanations. The project is told through five stories: who faces affordability pressure, what is happening in the rental market, whether Windsor is building enough housing, how Windsor compares with four similar Ontario cities, and a combined analysis that joins the datasets to answer questions none can answer alone. The combined analysis shows, for example, that 61% of Windsor renters can't afford an average 2-bedroom, that Windsor built only 59% of the homes its population growth needed, and that young renters are the most burdened age group.",
+        "team": [
+          "Pavan Rella",
+          "Romit Patel",
+          "Charmiben Patel",
+          "Charmiben Patel"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-27",
+        "title": "Production-Ready Unified AI Hardware Benchmarking & Recommendation Framework",
+        "description": "The project is a dashboard that predicts how fast AI chips (GPUs and other accelerators) are, using hardware specs and real MLPerf benchmark results. It then recommends the best hardware for JLR within limits on speed, power and cost. This term (Phase 7) we found and fixed mistakes in the earlier work, such as the model being shown the answers. We also added more data from AMD, Intel and Qualcomm. The predictions are now more accurate and more honest: the score on chips the model has never seen rose from 0.61 to 0.94.",
+        "team": [
+          "Dev Mehulkumar Kansara",
+          "Jaimil Kothari",
+          "Sahitya Nagar",
+          "Kothuru Monika"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-28",
+        "title": "Hybrid Video Inpainting",
+        "description": "This project will develop a hybrid video inpainting prototype for object removal and object replacement.",
+        "team": [
+          "Zhihan Zhang",
+          "Mingran Chen",
+          "Yarong Zhang"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-29",
+        "title": "Dense Scene 3D Reconstruction and Modeling",
+        "description": "Our project reconstructs a 3D scene from photos taken with a smartphone from different angles. The system estimates where each photo was taken and combines the views to create a dense 3D point cloud that users can rotate and explore.",
+        "team": [
+          "Honghao Zhang",
+          "Lei Jiang"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-30",
+        "title": "Wake Up!",
+        "description": "Wake Up! is a first-person psychological horror game where players experience an ordinary work week that slowly takes an unsettling turn. Players must explore their home, complete their morning tasks, and identify if something seems out of place. As strange dreams and unsettling experiences unfold throughout the week, the daily events and interactions reveal pieces of a larger story. Can you make it through the week?",
+        "team": [
+          "Emily Mills",
+          "Michaela Nolf",
+          "Jessica Bishop",
+          "Katarina Mantay",
+          "Seun Samuel-Ipaye"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-31",
+        "title": "OpenFlock",
+        "description": "This project aims to demonstrate the crazy capabilities of surveillance technology. By combining cameras and sensors with a variety of computer-vision and ML models. This project simulates a variety of human recognition, tracking, classification, profiling, and predictive features - inside a LEGO Minifigure universe.",
+        "team": [
+          "Paul Tenzer",
+          "Lucas Charbonneau"
+        ],
+        "demo": true,
+        "poster": false
+      },
+      {
+        "id": "p-32",
+        "title": "PinPoint – Neighbr Community Platform",
+        "description": "PinPoint is a community-focused web platform developed for Neighbr to connect residents, businesses, community organizations, schools, and municipal services along Wyandotte Street East in Olde Riverside. Its shared interactive map provides a central interface for reporting neighbourhood issues, sharing community and school information, publishing updates, communicating through chats, and accessing a marketplace. The prototype supports eleven user types, each with tailored interfaces and privacy permissions.",
+        "team": [
+          "Devu Babu Sheeja",
+          "Mounika Boggarapu",
+          "Purab Singh Mohan",
+          "Bhavana Volati"
+        ],
+        "demo": true,
+        "poster": false
       }
     ]
   },
   {
     "id": "zone-4",
-    "name": "Zone 4. Applications & Platforms",
-    "theme": "End-user platforms, systems integration, social impact, general software",
+    "name": "Zone 4: Software Platforms & Practical Applications",
+    "theme": "Full-stack web and mobile apps, marketplaces, APIs, business and lifestyle tools",
     "projects": [
       {
-        "id": "p-24",
-        "title": "LearnTogether",
-        "description": "This collaborative learning platform aims to connect students at the University of Windsor together and foster long-lasting connections that benefit everyone. It is a platform where students can come together to learn, teach, and meet new people through a platform built by students, for students!",
-        "team": [
-          "Tej Baidwan",
-          "Salar Gorgees",
-          "Evan Proulx",
-          "Ali Mehdi"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Olena Syrotkina"
-      },
-      {
-        "id": "p-25",
-        "title": "3Fires (Indigenous Mapping Platform)",
-        "description": "Our project, The 3Fires Platform: Dynamic Mapping of Indigenous Mobility in Southwestern Ontario, aims to improve accessibility to this data by proposing the development of an interactive, web-based mapping system that visualizes Indigenous presence, movement, and settlement across time in Southwestern Ontario. Built using open-source technologies, the platform will serve as an educational community resource that supports historical awareness and reconciliation through accessible digital storytelling.",
-        "team": [
-          "Norika Upadhyay",
-          "Anika Khan",
-          "Chloe Abbruzzese",
-          "Lena Al-Shehmany"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Ziad Kobti, Andreas Maniatis"
-      },
-      {
-        "id": "p-26",
-        "title": "Lancer (SHEILD) Bioinformatics",
-        "description": "The Lancer SHEILD is a system developed to manage and analyze the bioinformatics data of Lancer student-athletes at the University of Windsor. It provides a way for coaches to no longer have to track sports health data in excel sheets, but to use a streamlined tool to store and view health data. The main purpose of the project is to enable the athletics department to make use of the data they collect on athletes to generate valuable insights.",
-        "team": [
-          "Humza Khan",
-          "Omar Kadish",
-          "Victoria Asenuga",
-          "Alex Nickerson"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr Imran Ahmed"
-      },
-      {
-        "id": "p-27",
-        "title": "Multiplayer Game (Lethal Company-inspired)",
-        "description": "Multiplayer game based off Lethal Company",
-        "team": [
-          "Daniel Yun"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Arunita Jaekel"
-      },
-      {
-        "id": "p-28",
-        "title": "The Mouse, the Mite, and the Mushroom (Game)",
-        "description": "A 3D role-playing game developed in Unity",
-        "team": [
-          "Arfaa Rashid"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Ryan Scott"
-      },
-      {
-        "id": "p-29",
-        "title": "Hoop Metric Academy Mobile App",
-        "description": "A mobile app designed for the purpose of facilitating a youth basketball academy organization's services involving coaching and running basketball drills.",
-        "team": [
-          "Hamza Hussein"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Neil Cesario & Peaches Madarang Cesario"
-      },
-      {
-        "id": "p-30",
-        "title": "URide",
-        "description": "URide was born from a simple observation: university students often travel similar routes but separately, spending money they could save by sharing rides. We built a platform that makes it easy, safe, and social.",
-        "team": [
-          "Wangning Shao",
-          "Chirag Sanjaykumar Ray",
-          "Ahmed Hasnain Mirza",
-          "Faseeh U Rehman Qureshi",
-          "Rohan"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Olena Syrotkina"
-      },
-      {
-        "id": "p-31",
-        "title": "RentShield",
-        "description": "RentShield is a secure rental platform designed for international students and newcomers to find verified housing without the risk of scams. By combining identity verification, landlord validation, smart roommate matching, and in-app communication, RentShield ensures a safe, transparent, and trustworthy renting experience. Our mission is to eliminate rental fraud and make finding a home in a new country safe and stress-free.",
-        "team": [
-          "Pruthviraj Rathod",
-          "Gargi Rami",
-          "Ramandeep kaur saini"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Olena Syrotkina"
-      },
-      {
-        "id": "p-32",
-        "title": "InMaps",
-        "description": "A navigation system which can give you shortest path in any multi floored building , it works without using gps system and any third party devices.app is build on unity to have seamless navigation and better experience to user.",
-        "team": [
-          "sarvesh solanke",
-          "Hemit Rana",
-          "Jasmeen Kaur",
-          "Charmi Patel"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Kalyani Selvarajah"
-      },
-      {
         "id": "p-33",
-        "title": "Apple Explorer",
-        "description": "A detailed, searchable database of apple varieties created in collaboration with Agriculture Canada.",
+        "title": "LearnTogether",
+        "description": "LearnTogether is a full-stack web platform where students at the University of Windsor can come together to support one another with their studies and build lasting connections that can endure throughout their academic journey. It facilitates student engagement and discussion through matching students based on tutoring needs.",
         "team": [
-          "Maria Aguirre",
-          "Kevin Bui",
-          "Raad Islam",
-          "Aaron Sinn"
+          "Liam Hilbers",
+          "Denys Cuevas"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Olena Syrotkina"
+        "poster": false
       },
       {
         "id": "p-34",
-        "title": "CreditStart CA",
-        "description": "An interactive financial navigation platform designed specifically for international students arriving in Canada. Traditional banking treats newcomers as high-risk due to a lack of credit history. This platform solves the 'credit catch-22' by demystifying the Canadian scoring algorithm, providing a gamified 90-day credit-building roadmap, and matching students with high-approval starter banking packages. The goal is to guide newcomers from 'zero history' to a prime credit score in their first year.",
+        "title": "Campus Swap",
+        "description": "Every term, students spend hundreds of dollars on textbooks they use for a few months, then struggle to sell them through messy Facebook groups and bulletin boards. CampusSwap fixes that. It's a student-only marketplace built with Django where you can search by course code like COMP 1030, see every book listed for your course, message the seller, and meet on campus. Guests can browse freely, and a free student account lets you post listings, save favourites, and rate sellers. Buy smart, sell easy, waste less.",
         "team": [
-          "Revanth Katari",
-          "Kishore Katari"
+          "Sindhu Dudekula",
+          "Uday Kumar Reddy",
+          "Tanu Sree Reddy"
         ],
         "demo": true,
         "poster": false
       },
       {
         "id": "p-35",
-        "title": "Digital Transformation in Canadian Banking",
-        "description": "This project explores the relationship between technological innovation and economic performance in the Canadian banking sector. Using economic data and time-series analysis, this study focuses on how key economic indicators move together within the banking industry. These findings provide insight into how digital transformation can influence the future of banking in Canada.",
+        "title": "BreakIn",
+        "description": "Great students get filtered out because they refuse to inflate their resumes, while employers still hire people who oversold themselves. BreakIn builds every application from evidence, such as real projects and commit history, so applicants are judged on what they have actually done.",
         "team": [
-          "Nikolina Panzalovic"
+          "Bokai Yang"
         ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Dr. Shafaq Khan"
-      }
-    ]
-  },
-  {
-    "id": "zone-5",
-    "name": "Zone 5: AI & Machine Learning",
-    "theme": "Modeling, prediction, NLP, CV, recommender systems, explainability",
-    "projects": [
+        "demo": true,
+        "poster": false
+      },
       {
         "id": "p-36",
-        "title": "Aperture - AI Photography Coach",
-        "description": "Aperture AI is an autonomous, privacy-first camera that eliminates the struggle of taking high-quality solo photos. Instead of relying on a timer, it uses real-time computer vision to track 33 body landmarks, measure pose stability, and automatically trigger the shutter at the exact moment you're ready. After capturing the image, an integrated AI coach analyzes composition, lighting, and posture to provide instant feedback. Built with a local-first architecture using Next.js, MediaPipe, and WebAssembly, the system runs directly in the browser to ensure both high performance and biometric privacy. Aperture AI transforms a simple camera utility into an intelligent photography agent that sees, calculates, and captures with precision.",
+        "title": "ArcheoVault - Preserving History. Connecting Discoveries.",
+        "description": "ArcheoVault is an intelligent digital platform designed to help archaeological, historical, and research organizations securely preserve, organize, and explore their valuable collections. It brings historical documents, excavation reports, maps, artifact records, and research materials into one centralized system with smart search, structured metadata, access control, and document review workflows. By integrating AI-powered capabilities, ArcheoVault aims to simplify research, uncover meaningful connections, and preserve historical knowledge for future generations.",
         "team": [
-          "Temirlan Rashid"
+          "Aditiben Parmar",
+          "Rinilkumar Parmar",
+          "Janitha Reddy Salla"
         ],
         "demo": true,
         "poster": false
       },
       {
         "id": "p-37",
-        "title": "Bob's Analysis",
-        "description": "Bobs Analysis is a simple tool that runs sentiment analysis on steam game reviews, and provides a comprehensive overview of the overall sentiment of each game, and each review as well.",
+        "title": "VegSure: Scan. Check. Eat Safe.",
+        "description": "VegSure helps vegetarians, eggless and Jain eaters, and people with food allergies eat out with confidence. Pick your diet and allergies, and VegSure suggests suitable dishes from a large built-in food and restaurant database. You can explore and search veg-friendly places in Windsor, and scan a menu photo to see which dishes might be risky for you.",
         "team": [
-          "Saymon Hwaier",
-          "Nicholas Flay",
-          "Niko Linfield",
-          "Umayer Khan"
+          "Rudra Patel",
+          "Nilang Jotaniya"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Prashanth Cheluvasai Ranga"
+        "poster": false
       },
       {
         "id": "p-38",
-        "title": "Sentiment Analysis on X/Twitter Posts",
-        "description": "The subject of this project is sentiment analysis of social media posts using AI. Sentiment analysis (also known as opinion mining) involves using machine learning (ML) and natural language processing (NLP) to analyze text and extract the feeling conveyed by the text. Our group's project applies sentiment analysis models to data from X/Twitter to extract the overall opinion of the userbase on various trending topics from recent history.",
+        "title": "Rentage",
+        "description": "Rentage is a property management platform that brings everything a landlord needs into one place: maintenance requests and work orders, units and leases, rent tracking, rental applications, vendors, and long-term capital projects. It also keeps tenants and landlords connected, with a tenant portal for submitting repair requests, paying rent, and receiving building notices and updates directly.",
         "team": [
-          "Huzaifa Shafiq",
-          "Angela Lan",
-          "Ayaan Ahmed"
+          "Katarina Mantay",
+          "Aditya Patel"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Prashanth Cheluvasai Ranga"
+        "poster": false
       },
       {
         "id": "p-39",
-        "title": "Reddit Stock Sentiment Analysis Tool",
-        "description": "Using a fine tuned DeBERTa AI model, we are analyzing the sentiment of various stocks using Reddit posts.",
+        "title": "Daily Nutrition App",
+        "description": "Daily Nutrition helps users track the essential nutrients they consume throughout the day, see what their body still needs, and make more informed choices about what to eat next. It also keeps a history of past nutrition records so users can review their intake over time.",
         "team": [
-          "Yazan Hailat",
-          "Ahmad Salman",
-          "Samarveer Manku"
+          "Zhuqing Sha"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Prashanth Cheluvasai Ranga"
+        "poster": false
       },
       {
         "id": "p-40",
-        "title": "MusicRex",
-        "description": "Music Rex is an interactive music recommendation platform that helps users discover new songs by analyzing their favorite artists, genres, and current mood.",
+        "title": "NEVER AGAIN – Learn. Evolve. Protect.",
+        "description": "NEVER AGAIN is an AI-powered personal experience and safety companion that transforms negative experiences into meaningful life lessons. It identifies recurring behavioural patterns from users' past experiences and provides personalized insights to help them understand themselves, make better decisions, and avoid repeating the same mistakes. Going beyond personal growth, NEVER AGAIN also offers discreet safety features such as fake incoming calls, one-tap SOS alerts, and trusted-contact notifications to help users navigate uncomfortable or potentially unsafe situations. Because some experiences should teach us something, not happen again.",
         "team": [
-          "Lance Samonte",
-          "Nathan Serre",
-          "Tory Provenzano",
-          "Cody Taylor"
+          "Darshan Desai",
+          "Krish Desai"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Prashanth Cehluvasai Ranga (Prof Ranga)"
+        "poster": false
       },
       {
         "id": "p-41",
-        "title": "Nutritional Info Identifier",
-        "description": "A food pokedex app that scans food and spits out facts and recipes",
+        "title": "Aerrand Developer API",
+        "description": "Aerrand Developer API streamlines delivery bookings for businesses by replacing manual website-based orders with automated software integration. The project provides a secure, documented REST API that enables verified businesses to retrieve delivery prices, book deliveries, make payments through prepaid wallets, track drivers in real time, and receive automated status updates through webhooks. It also includes an administrative console for Aerrand staff to manage business approvals, wallets, pricing, and delivery operations. The solution improves scalability and operational efficiency for business customers.",
         "team": [
-          "Ada Taing",
-          "Kimberly Eak",
-          "Trina Das"
+          "Deep Ashvinbhai Mistry",
+          "Devarsh Tikendra Patel",
+          "Yashkumar Dasharathbhai Prajapati",
+          "Pruthviraj Arvindsinh Rathod"
         ],
         "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Jessica Chen"
+        "poster": false
       },
       {
         "id": "p-42",
-        "title": "GrowLiv: AI-Powered Agricultural Pest Detection",
-        "description": "GrowLiv is an AI-powered computer vision system designed to detect and identify agricultural insect pests from a single image. The system combines object detection, segmentation, and classification models to analyze insect images, with a focus on pests relevant to Ontario agriculture.",
+        "title": "CRM Integration and Revenue Intelligence App",
+        "description": "The project integrates CRM systems and consolidates event-related data to generate revenue insights and identify patterns behind successful events. Its primary focus is business data integration, analytics, and practical decision support.",
         "team": [
-          "Shafiul Kalam",
-          "Ali Kalakech",
-          "Taha Shahzad"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Kobti and Dr. Akhshik"
-      },
-      {
-        "id": "p-43",
-        "title": "AI-Driven Greenhouse Climate Control",
-        "description": "Utilizing deep learning models to predict greenhouse climate conditions and optimize environmental control strategies. Provides a web dashboard allowing users to run predictions, visualize trends, analyze model explainability, and simulate climate control scenarios.",
-        "team": [
-          "Chris Bolton",
-          "Nicholas Cecchin",
-          "Htoo Myat Soe Paing"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Xiaobu Yuan and Rustem Izmailov"
-      },
-      {
-        "id": "p-44",
-        "title": "S.M.A.R.T AI Avatar Framework",
-        "description": "Our project is about how the new Uwindsor S.M.A.R.T online learning platform will have a 3D AI Avatar that will interact and react with the user. In this project we investigated how the avatar will engage with the user and base their face expression and body posture based on users interaction, while diving through and experimemting with different 3D AI model frameworks, from legacy to modern.",
-        "team": [
-          "Yahia Hassan",
-          "Aarsal Masoodi",
-          "Sudarshan Niroula"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Xiaobu Yuan"
-      },
-      {
-        "id": "p-45",
-        "title": "Mini Professor AI",
-        "description": "Think of Mini Professor as an always-available, personal tutor. It lets professors turn their static PDFs and slides into an interactive AI chat. Students get instant, reliable answers backed by exact source citations, so they spend less time searching and more time actually learning.",
-        "team": [
-          "Farhan Anwar Mohammed"
+          "Amir Hossein Danesh",
+          "Marissa Mowers"
         ],
         "demo": true,
         "poster": false
-      },
-      {
-        "id": "p-46",
-        "title": "MindLog",
-        "description": "MindLog is a smart mobile app that turns your everyday thoughts into meaningful stories. Instead of struggling to write long diary entries, you can simply speak or type naturally about your day'just like talking to a friend. Using powerful Artificial Intelligence, MindLog listens to your raw thoughts and automatically transforms them into clear, well-structured journal entries. It captures important moments, emotions, reflections, and lessons, helping you understand your day better without any extra effort. As days turn into weeks and months, MindLog builds a personal digital diary that grows with you. You can revisit past memories, edit entries, and reflect on your journey over time. This makes journaling easy, engaging, and stress-free, even for users who don't enjoy writing.",
-        "team": [
-          "Li Xinyi",
-          "Han Qiaoqiao",
-          "Mou Junzhou",
-          "Xiang Yuhan"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Kalyani Selvarajah"
-      },
-      {
-        "id": "p-47",
-        "title": "DreamTale",
-        "description": "DreamTale is a creative mobile app that lets users build and explore their own imaginary universe with the help of Artificial Intelligence. Instead of just reading stories, users become the creator of their own dream world. Users can design their world by setting its rules, creating characters, and defining the basic storyline. Once the world is created, DreamTale uses AI to automatically generate new story events and plot developments every day, making the world feel alive and constantly evolving. What makes DreamTale unique is that users are always in control. They can step in at any time to change the story, guide characters, or introduce new ideas. The story continues endlessly, growing richer over time, until the user decides to bring it to an end. DreamTale turns imagination into an interactive experience, blending creativity, storytelling, and AI into one immersive adventure.",
-        "team": [
-          "An Do Hong",
-          "Sweatha Panneer Selvam",
-          "Christian Rios Mancilla",
-          "Zhaojun Zhang",
-          "Tingwan Zhou"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Kalyani Selvarajah"
-      },
-      {
-        "id": "p-48",
-        "title": "AI Student Burnout Risk Predictor",
-        "description": "An interactive web app that predicts student burnout risk from 6 lifestyle inputs (sleep, stress, workload, activity, and social interaction) using a multimodal machine learning model trained on real StudentLife sensor data. It shows your risk level (Low / Medium / High), a risk probability meter, the top contributing factors via SHAP explainability, and personalised lifestyle recommendations.",
-        "team": [
-          "Md Israk Hossain",
-          "Jaimil Kothari",
-          "Sahitya Nagar",
-          "Amol Dhami",
-          "Ronit Rakeshkumar Lad"
-        ],
-        "demo": true,
-        "poster": false,
-        "supervisor": "Dr. Kalyani Selvarajah"
-      },
-      {
-        "id": "p-49",
-        "title": "Rural Area Health Care System",
-        "description": "This project is a simple web-based healthcare system designed for rural areas. It predicts diseases like diabetes, blood pressure, asthma, cold, and gastroenteritis based on symptoms using machine learning. The system is easy to use, works offline, and helps in early diagnosis where medical facilities are limited.",
-        "team": [
-          "SAI SRINIVAS UPPARA"
-        ],
-        "demo": true,
-        "poster": false
-      },
-      {
-        "id": "p-50",
-        "title": "FitTrack",
-        "description": "Solving Data Fatigue for fitness tracking. We are the most tracked generation in history, yet we are also the most confused. The core problem is Data Fatigue: existing apps collect massive amounts of numbers but leave the heavy burden of interpretation entirely on the user. We built FitTrack to solve this last mile problem. Our motivation was to create a bridge between raw biological signals like HRV, sleep architecture, and stress loads'and actual human behavior. We wanted to move away from static charts and toward a Daily Decision System that tells you what to do now. We learned that Natural Language is the New UI. By replacing rigid database search bars with semantic intake where a user can simply type in natural language we reduced logging friction dramatically. The Logic Pipeline The novelty of our project is the Deterministic'Generative Hybrid. We don't just ask an AI for generic advice; we compute hard metrics first to ensure the coaching is grounded. Data Ingestion: We pull real-time health signals (sleep stages, resting heart rate, HRV) via Google Health integrations. Deterministic Calculation: We compute hard metrics locally on the backend. For example, we calculate Sleep Debt to estimate recovery needs. LLM Synthesis: These hard facts are passed into openai_service.py to generate categorized, narrative coaching tips. Transparency builds trust. By showing the Energy Curve (a visual representation of daily energy windows), we aren't just giving orders we're teaching users how to interpret their own signals. Existing solutions are either too simple (basic trackers) or too complex (data autopsies). FitTrack wins because it turns the noise of biometrics into the clarity of a conversations.",
-        "team": [
-          "Rustem Izmailov",
-          "Nishant Gowthaman",
-          "Vimanga"
-        ],
-        "demo": true,
-        "poster": false
-      },
-      {
-        "id": "p-51",
-        "title": "Defect Detection in Plastic Pipe Welds",
-        "description": "Polyethylene plastic pipes are commonly used to transport water and gas. These pipes are frequently connected using electrofusion, a process whereby a sleeve with built-in electric heating elements is fused to the ends of two pipes. The success or failure of this weld can be seen using ultrasonic scans. However, these scans are often difficult to interpret. The goal of this work was to develop a machine learning tool to automatically analyze these scans and detect whether or not a weld was defective.",
-        "team": [
-          "Faraan Rashid"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Dr. Ryan Scott"
-      },
-      {
-        "id": "p-52",
-        "title": "Transparent Intelligent Decision Support System",
-        "description": "This work presents a an Intelligent Decision Support System (IDSS) integrating Natural Language Processing (NLP), Automated Machine Learning (AutoML), and Explainable AI (XAI) for financial data analytics.",
-        "team": [
-          "Saimon Thegai"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Dr. Shafaq Khan"
-      },
-      {
-        "id": "p-53",
-        "title": "PCOSCare",
-        "description": "PCOSCare: A Hybrid AI Framework for Continuous and Adaptive PCOS Management PCOSCare is an intelligent web-based platform designed to improve the early detection and long-term management of Polycystic Ovary Syndrome (PCOS). Instead of providing a simple yes/no diagnosis, our system uses a Machine Learning model (Random Forest) to generate a personalized percentage-based risk score based on lifestyle, clinical, and hormonal factors.",
-        "team": [
-          "Parmida Khashayar"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Dr.khan"
-      },
-      {
-        "id": "p-54",
-        "title": "Anomaly Detection (DINOv2)",
-        "description": "This project explores unsupervised anomaly detection in industrial images using pre-trained self-supervised Vision Transformers, specifically DINOv2. The goal is to detect and localize defects in manufacturing datasets (MVTec AD) without any defect labels, generating interpretable anomaly heatmaps. The work aligns with the project description: leveraging self-supervised models like DINO, fine-tuning for anomaly maps, and benchmarking against conventional methods.",
-        "team": [
-          "Arbaz Sikandar",
-          "Affan Amin"
-        ],
-        "demo": false,
-        "poster": true,
-        "supervisor": "Dr. Shaon Shuvo"
-      },
-      {
-        "id": "p-55",
-        "title": "Trusting AI in Healthcare",
-        "description": "A poster on trust, transparency, and responsible use of artificial intelligence in healthcare settings (placeholder summary until final copy is available).",
-        "team": [
-          "John Doe"
-        ],
-        "demo": false,
-        "poster": true
       }
     ]
   }
