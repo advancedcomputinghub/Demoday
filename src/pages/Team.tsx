@@ -85,9 +85,15 @@ const TEAM_MEMBERS_BASE = [
     designation: 'Demo Day Poster Presentation Committee',
     url: 'https://www.uwindsor.ca/science/computerscience/242398/dr-shaoquan-jiang',
   },
-  { id: 8, name: 'Mrs. Katie Noonan', designation: 'MAC Program Secretary' },
-  { id: 9, name: 'Mr. Rithish Ashwin Suresh Kumar', designation: 'Website Development', url: 'https://www.linkedin.com/in/rithish-ashwin',},
-  { id: 10, name: 'Mr. Mohammad Faisal Alam', designation: 'Website Development' },
+  {
+    id: 8,
+    name: 'Dr. Andreas Maniatis',
+    designation: 'Audio and Visual Committee',
+    url: 'https://www.uwindsor.ca/science/computerscience/375880/dr-andreas-maniatis',
+  },
+  { id: 9, name: 'Mrs. Katie Noonan', designation: 'MAC Program Secretary' },
+  { id: 10, name: 'Mr. Rithish Ashwin Suresh Kumar', designation: 'Website Development', url: 'https://www.linkedin.com/in/rithish-ashwin',},
+  { id: 11, name: 'Mr. Mohammad Faisal Alam', designation: 'Website Development' },
 ];
 
 const TEAM_MEMBERS = TEAM_MEMBERS_BASE.map(member => ({
@@ -385,10 +391,10 @@ export default function Team() {
               </div>
             </div>
 
-            {/* Layer 3: Members 5-7 */}
+            {/* Layer 3: Members 5-8 */}
             <div className="space-y-4">
               <div className="flex flex-wrap justify-center gap-8 md:gap-12">
-                {TEAM_MEMBERS.slice(4, 7).map((member) => (
+                {TEAM_MEMBERS.slice(4, 8).map((member) => (
                   <motion.div
                     key={member.id}
                     variants={itemVariants}
@@ -449,9 +455,9 @@ export default function Team() {
               </div>
             </div>
 
-            {/* Layer 4: Members 8-10 */}
+            {/* Layer 4: Members 9-11 */}
             <div className="flex flex-wrap justify-center gap-8 md:gap-12">
-              {TEAM_MEMBERS.slice(7, 10).map((member) => (
+              {TEAM_MEMBERS.slice(8, 11).map((member) => (
                 <motion.div key={member.id} variants={itemVariants} className="group flex flex-col items-center text-center w-56 md:w-64">
                   {member.url ? (
                     <a
