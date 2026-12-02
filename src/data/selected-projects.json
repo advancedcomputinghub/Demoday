@@ -197,8 +197,8 @@
       },
       {
         "id": "p-18",
-        "title": "HealthLens",
-        "description": "HealthLens is an AI-powered proof of concept designed to consolidate healthcare documents into a longitudinal patient record. It validates patient identity, organizes health measurements and trends, identifies missing health parameters, and generates evidence-grounded explanations. Using Python, Flask, SQLite, and a local language model, the prototype explores metabolic, cardiovascular, and women's health patterns, including PCOS-related indicators. It successfully processed 900 mixed real and synthetic de-identified patient workbooks and passed 172 automated tests. The system is educational and non-diagnostic, not clinically validated.",
+        "title": "PranaSync",
+        "description": "PranaSync is an AI-powered proof of concept designed to consolidate healthcare documents into a longitudinal patient record. It validates patient identity, organizes health measurements and trends, identifies missing health parameters, and generates evidence-grounded explanations. Using Python, Flask, SQLite, and a local language model, the prototype explores metabolic, cardiovascular, and women's health patterns, including PCOS-related indicators. It successfully processed 900 mixed real and synthetic de-identified patient workbooks and passed 172 automated tests. The system is educational and non-diagnostic, not clinically validated.",
         "team": [
           "Sindhu Padmaja Dudekula",
           "Tanu Sree Reddy Gavinnolla",
