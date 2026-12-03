@@ -3,6 +3,7 @@ import { motion, useInView } from 'motion/react';
 import { Calendar, MapPin, Clock, Menu, X } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { SUBMISSION_DEADLINE_DATE, EVENT_DATE, EVENT_TIME_RANGE, EVENT_VENUE } from '../constants/dates';
+import { VOTING_URL } from '../constants/links';
 
 const teamImageModules = import.meta.glob<{ default: string }>('/public/team-pics/*.{jpg,jpeg,png}', { eager: true });
 
@@ -164,7 +165,7 @@ export default function Team() {
           <button
             type="button"
             onClick={() => goHome()}
-            className="flex items-center gap-3 text-left cursor-pointer transition-opacity hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0f] rounded-lg"
+            className="flex items-center gap-3 shrink-0 whitespace-nowrap text-left cursor-pointer transition-opacity hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0f] rounded-lg"
             aria-label="Back to home"
           >
             <img src={`${import.meta.env.BASE_URL}uw-logo-shield.png`} alt="" className="h-10 w-10 shrink-0 object-contain" />
@@ -175,7 +176,7 @@ export default function Team() {
           </button>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-5 xl:gap-8 whitespace-nowrap">
             <button onClick={() => goHome('#about')} className={navButtonClass}>About</button>
             <button onClick={() => goHome('#gallery')} className={navButtonClass}>Gallery</button>
             {showSelectedProjects ? (
@@ -185,14 +186,23 @@ export default function Team() {
             )}
             <button onClick={() => goHome('#attend')} className={navButtonClass}>Attend</button>
             <button onClick={() => goHome('#schedule')} className={navButtonClass}>Schedule</button>
+            <button onClick={() => navigate('/booklet-agenda')} className={navButtonClass}>Booklet &amp; Agenda</button>
             <button onClick={() => goHome('#faq')} className={navButtonClass}>FAQ</button>
             <button onClick={() => navigate('/team')} className={navButtonActiveClass}>Our Team</button>
+            <a
+              href={VOTING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-1.5 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 transition-all duration-300 font-medium text-sm"
+            >
+              Vote
+            </a>
           </div>
 
           <button
             type="button"
             onClick={() => setMobileMenuOpen((o) => !o)}
-            className="md:hidden p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center"
+            className="lg:hidden p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center"
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileMenuOpen}
           >
@@ -203,7 +213,7 @@ export default function Team() {
 
       {/* Mobile menu */}
       {mobileMenuOpen && (
-        <div className="fixed inset-0 z-40 bg-black/60 md:hidden" aria-hidden={!mobileMenuOpen}>
+        <div className="fixed inset-0 z-40 bg-black/60 lg:hidden" aria-hidden={!mobileMenuOpen}>
           <div className="absolute inset-x-0 top-[56px] bg-[#050509] border-b border-white/10 shadow-2xl">
             <div className="max-w-7xl mx-auto px-4 py-4 space-y-1">
               {[
@@ -237,11 +247,25 @@ export default function Team() {
                 </button>
               )}
               <button
+                onClick={() => { setMobileMenuOpen(false); navigate('/booklet-agenda'); }}
+                className="w-full text-left py-3 px-4 rounded-xl text-lg font-medium transition-all min-h-[48px] text-gray-400 hover:text-white hover:bg-white/5"
+              >
+                Booklet &amp; Agenda
+              </button>
+              <button
                 onClick={() => { setMobileMenuOpen(false); navigate('/team'); }}
                 className="w-full text-left py-3 px-4 rounded-xl text-lg font-medium transition-all min-h-[48px] text-white bg-white/10"
               >
                 Our Team
               </button>
+              <a
+                href={VOTING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full text-left py-3 px-4 rounded-xl text-lg font-medium transition-all min-h-[48px] text-purple-300 hover:text-white hover:bg-white/5"
+              >
+                Vote for People&apos;s Choice
+              </a>
             </div>
           </div>
         </div>

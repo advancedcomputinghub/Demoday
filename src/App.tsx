@@ -5,6 +5,7 @@ import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useInView } from 'motion/react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import {SUBMISSION_DEADLINE_DATE, EVENT_DATE, EVENT_END_DATE, EVENT_TIME_RANGE, EVENT_VENUE, DEMO_DAY_SEASON, DEMO_DAY_YEAR} from './constants/dates';
+import { VOTING_URL } from './constants/links';
 const SECTION_IDS = ['hero', 'about', 'gallery', 'submit', 'attend', 'schedule', 'faq', 'meet-the-team'] as const;
 
 const scheduleStaggerVariants = { hidden: {}, visible: { transition: { staggerChildren: 0.065, delayChildren: 0.12 } } };
@@ -217,7 +218,7 @@ export default function App() {
           <button
             type="button"
             onClick={() => scrollToSection('hero')}
-            className="flex items-center gap-3 text-left cursor-pointer transition-opacity hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0f] rounded-lg"
+            className="flex items-center gap-3 shrink-0 whitespace-nowrap text-left cursor-pointer transition-opacity hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0f] rounded-lg"
             aria-label="Back to top"
           >
             <img src={`${import.meta.env.BASE_URL}uw-logo-shield.png`} alt="" className="h-10 w-10 shrink-0 object-contain" />
@@ -226,7 +227,7 @@ export default function App() {
               <span className="text-xs text-gray-400">University of Windsor</span>
             </div>
           </button>
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-5 xl:gap-8 whitespace-nowrap">
             <button onClick={() => scrollToSection('about')} className={navLinkClass(activeSectionIndex === 1)}>
               About
             </button>
@@ -247,6 +248,9 @@ export default function App() {
                 Selected Projects
               </button>
             )*/}
+            <button onClick={() => navigate('/booklet-agenda')} className={navLinkClass(false)}>
+              Booklet &amp; Agenda
+            </button>
             <button onClick={() => scrollToSection('faq')} className={navLinkClass(activeSectionIndex === 6)}>
               FAQ
             </button>
@@ -256,11 +260,19 @@ export default function App() {
             >
               Our Team
             </button>
+            <a
+              href={VOTING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-1.5 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 transition-all duration-300 font-medium text-sm"
+            >
+              Vote
+            </a>
           </div>
           <button
             type="button"
             onClick={() => setMobileMenuOpen((o) => !o)}
-            className="md:hidden p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center"
+            className="lg:hidden p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center"
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileMenuOpen}
           >
@@ -278,7 +290,7 @@ export default function App() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm md:hidden"
+              className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm lg:hidden"
               aria-hidden="true"
               onClick={() => setMobileMenuOpen(false)}
             />
@@ -287,7 +299,7 @@ export default function App() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: '100%' }}
               transition={{ type: 'tween', duration: 0.25 }}
-              className="fixed top-0 right-0 bottom-0 z-50 w-full max-w-[280px] bg-[#0a0a0f]/98 border-l border-white/10 py-20 px-6 flex flex-col gap-2 md:hidden"
+              className="fixed top-0 right-0 bottom-0 z-50 w-full max-w-[280px] bg-[#0a0a0f]/98 border-l border-white/10 py-20 px-6 flex flex-col gap-2 lg:hidden"
             >
               {[
                 { id: 'about', label: 'About' },
@@ -328,11 +340,25 @@ export default function App() {
                 </button>
               )}
               <button
+                onClick={() => { setMobileMenuOpen(false); navigate('/booklet-agenda'); }}
+                className="text-left py-3 px-4 rounded-xl text-lg font-medium transition-all min-h-[48px] text-gray-400 hover:text-white hover:bg-white/5"
+              >
+                Booklet &amp; Agenda
+              </button>
+              <button
                 onClick={() => scrollToSection('meet-the-team')}
                 className="text-left py-3 px-4 rounded-xl text-lg font-medium transition-all min-h-[48px] text-gray-400 hover:text-white hover:bg-white/5"
               >
                 Our Team
               </button>
+              <a
+                href={VOTING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-left py-3 px-4 rounded-xl text-lg font-medium transition-all min-h-[48px] text-purple-300 hover:text-white hover:bg-white/5"
+              >
+                Vote for People&apos;s Choice
+              </a>
             </motion.div>
           </>
         )}
